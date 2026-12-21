@@ -1,0 +1,22 @@
+{
+  "project": "PHP Learning Hub",
+  "version": 1,
+  "language": [
+    "en",
+    "hi"
+  ],
+  "topics": [
+    "Introduction to PHP",
+    "Variables",
+    "Data Types",
+    "Operators",
+    "Conditional Statements",
+    "Loops",
+    "Functions",
+    "Arrays",
+    "HTML Forms",
+    "GET and POST",
+    "Sessions",
+    "Cookies"
+  ]
+}
